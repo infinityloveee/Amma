@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Love You Amma 💛</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #fff3b0, #ffe066);
+  overflow-x: hidden;
+  color: #4a3b00;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.6em;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 1.2em;
+  margin-bottom: 25px;
+  font-style: italic;
+}
+
+.image-box img {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 8px solid #ffcc00;
+  box-shadow: 0 0 40px rgba(255, 204, 0, 0.7);
+  filter: saturate(120%) brightness(105%);
+}
+
+.play-btn {
+  margin-top: 25px;
+  background: #FFD700;
+  color: #000;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 40px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 25px rgba(255,215,0,0.7);
+}
+
+.message {
+  background: rgba(255,255,255,0.6);
+  padding: 25px;
+  border-radius: 20px;
+  margin-top: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  line-height: 1.8;
+}
+
+.lyrics {
+  margin-top: 40px;
+  padding: 25px;
+  background: rgba(255,255,255,0.55);
+  border-radius: 20px;
+  text-align: left;
+  font-size: 0.95em;
+  line-height: 1.7;
+}
+
+/* Floating hearts */
+.heart {
+  position: fixed;
+  bottom: -10px;
+  font-size: 22px;
+  animation: floatUp 6s linear forwards;
+  opacity: 0.8;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-110vh) scale(1.6); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Love You Amma 💛</h1>
+
+  <div class="subtitle">
+    I know you miss me…  
+    I miss you every single minute.
+  </div>
+
+  <div class="image-box">
+    <!-- Amma + Ponnu image (replace later with Ghibli style) -->
+    <img src="https://via.placeholder.com/300x300.png?text=Amma+%E2%9D%A4" alt="Amma">
+  </div>
+
+  <!-- MUSIC BUTTON -->
+  <button class="play-btn" onclick="playMusic()">💛 Tap to Play Song</button>
+
+  <div class="message">
+    Amma… enakku theriyum nee ennai romba miss pannuva 💛  
+    naanum unna every single minute miss pannitu than iruken.  
+    <br><br>
+    <b>I will come soon.</b><br>
+    Love you my world 🌍  
+    <br>
+    Miss you dee pattu 😭
+  </div>
+
+  <div class="lyrics">
+    <b>கண்கள் நீயே காற்றும் நீயே...</b><br><br>
+    கண்கள் நீயே காற்றும் நீயே  
+    தூணும் நீ துரும்பில் நீ  
+    வண்ணம் நீயே வானும் நீயே  
+    ஊனும் நீ உயிரும் நீ  
+    <br><br>
+    பல நாள் கனவே ஒரு நாள் நனவே  
+    ஏக்கங்கள் தீர்த்தாயே  
+    எனையே பிழிந்து உனை நான் எடுத்தேன்  
+    நான் தான் நீ வேறில்லை  
+    <br><br>
+    முகம் வெள்ளை தாள் அதில் முத்தத்தால்  
+    ஒரு வெண்பாவை நான் செய்தேன் கண்ணே  
+    இதழ் எச்சில் நீர் எனும் தீர்த்தத்தால்  
+    அதில் திருத்தங்கள் நீ செய்தாய் கண்ணே  
+    <br><br>
+    நான் கொள்ளும் கௌரவம் நீ 💛
+  </div>
+</div>
+
+<!-- AUDIO -->
+<audio id="bgMusic" loop>
+  <source src="kangal-neeye.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function playMusic() {
+  document.getElementById("bgMusic").play();
+}
+
+/* Floating hearts */
+setInterval(() => {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "💛";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (18 + Math.random() * 20) + "px";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 6000);
+}, 400);
+</script>
+
+</body>
+</html>
